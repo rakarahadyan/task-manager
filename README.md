@@ -32,7 +32,7 @@ A simple RESTful API for managing tasks, built with Node.js, Express, and Postgr
 2. **Install dependencies**
 
    ```bash
-   npm install
+   yarn install
    ```
 
 3. **Configure environment variables**
@@ -63,7 +63,7 @@ A simple RESTful API for managing tasks, built with Node.js, Express, and Postgr
 5. **Start the server**
 
    ```bash
-   npm start
+   yarn start
    ```
 
    The server will run at `http://localhost:3000`.
